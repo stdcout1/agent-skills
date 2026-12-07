@@ -1,2 +1,4 @@
 * text=auto eol=lf
 skills/*/references/shared/** linguist-generated=true
+skills/frontend-ui-engineering/data/** linguist-vendored=true
+skills/frontend-ui-engineering/scripts/*.py linguist-vendored=true

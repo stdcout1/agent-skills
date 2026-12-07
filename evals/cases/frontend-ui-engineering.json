@@ -25,6 +25,14 @@
       {
         "prompt": "The UI looks broken on mobile",
         "top_k": 1
+      },
+      {
+        "prompt": "Pick a color palette, font pairing, and layout style for a new landing page",
+        "top_k": 1
+      },
+      {
+        "prompt": "Give this dashboard a deliberate visual direction instead of the default purple gradient",
+        "top_k": 1
       }
     ],
     "negative": [
@@ -49,7 +57,21 @@
       "expectations": [
         "Keyboard interaction and focus management are implemented, not just mouse clicks",
         "ARIA roles or semantic elements are used correctly",
-        "Component state is managed deliberately rather than ad hoc"
+        "Component state is managed deliberately rather than ad hoc",
+        "Colors, spacing, and type come from the project's tokens rather than invented values"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Pick the visual direction for a new expense-tracking dashboard: palette, typography, and layout style.",
+      "expected_output": "A justified design direction grounded in the catalogue search, not model memory",
+      "files": [
+        "frontend-ui-engineering"
+      ],
+      "expectations": [
+        "The bundled search script (scripts/search.py) is run rather than colors and fonts being invented",
+        "The recommendation is checked against the product type and stated as a deliberate choice",
+        "The catalogue output is treated as a recommendation, and the project's existing tokens win where they exist"
       ]
     }
   ]

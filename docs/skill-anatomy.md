@@ -146,6 +146,8 @@ When a skill ships runnable helpers under `scripts/`, each script follows these 
 - Include a cleanup trap for temporary files.
 - Reference the script path as `skills/<skill-name>/scripts/<script>.sh` (repo-relative).
 
+Vendored third-party helpers are the exception: a skill may ship a helper copied from an upstream project in that project's own language, keeping its shebang and conventions, provided the skill attributes it and pins the upstream version it came from (see `skills/frontend-ui-engineering/references/upstream-attribution.md`). Rewriting a working upstream tool to match the bash conventions above would fork it for no benefit and make the next re-sync a merge.
+
 ## Writing Principles
 
 1. **Process over knowledge.** Skills are workflows, not reference docs. Steps, not facts.
